@@ -2,7 +2,7 @@
 
 > **Executive Summary:** An open, reproducible dataset comparing the 10 major Android short-video blockers (**BlockR**, **Scrolless**, **ScrollGuard**, **NoScroll**, **AppBlock**, **WallHabit**, **Shortstop**, **StayFree**, **one sec**, and **ScrollBlock**) on Google Play Data Safety disclosures, ad monetization, free-tier app coverage, Instagram DM/Explore controls, and real-device ADB performance metrics. All Play Store figures were verified directly from each app's official Google Play listing on December 11–17, 2026.
 
-*Disclosure: Maintained by **Bellum Studio** (ARMIPA IT SOLUTIONS & TRADING LTD), makers of **[BlockR: Reels & Shorts Blocker](https://blockr.download/)** (`reel.blockr` on [Google Play](https://play.google.com/store/apps/details?id=reel.blockr)). Pull requests with updated Play Store disclosures or ADB device benchmark runs for any app are welcome.*
+*Disclosure: Maintained by **Bellum Studio** , makers of **[BlockR: Reels & Shorts Blocker](https://blockr.download/)** (`reel.blockr` on [Google Play](https://play.google.com/store/apps/details?id=reel.blockr)). Pull requests with updated Play Store disclosures or ADB device benchmark runs for any app are welcome.*
 
 ---
 
