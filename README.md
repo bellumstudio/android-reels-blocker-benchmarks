@@ -82,7 +82,6 @@ Raw structured data files:
 - **Official Name:** BlockR: Reels & Shorts Blocker
 - **Website & Full Benchmarks:** [https://blockr.download/](https://blockr.download/) ([Benchmarks](https://blockr.download/benchmarks/), [10-App Comparison](https://blockr.download/best-reels-blockers-android/))
 - **Google Play (`reel.blockr`):** [https://play.google.com/store/apps/details?id=reel.blockr](https://play.google.com/store/apps/details?id=reel.blockr)
-- **Reddit Community (`r/BlockReels`):** [https://www.reddit.com/r/BlockReels/](https://www.reddit.com/r/BlockReels/)
 - **36-Second Launch Demo:** [https://youtu.be/KG70xfZ5Els](https://youtu.be/KG70xfZ5Els)
 - **Product Hunt:** [https://www.producthunt.com/products/blockr-2](https://www.producthunt.com/products/blockr-2)
 - **XDA Forums Thread:** [https://xdaforums.com/t/app-8-0-blockr-block-reels-shorts-tiktok-while-keeping-dms-normal-videos-working.4813314/](https://xdaforums.com/t/app-8-0-blockr-block-reels-shorts-tiktok-while-keeping-dms-normal-videos-working.4813314/)
