@@ -1,10 +1,12 @@
 # Android Instagram Reels & YouTube Shorts Blockers — 2026 Privacy, Feature & Performance Benchmark
 
-> **Executive Summary:** An open, reproducible dataset comparing the 10 major Android short-video blockers (**BlockR**, **Scrolless**, **ScrollGuard**, **NoScroll**, **AppBlock**, **WallHabit**, **Shortstop**, **StayFree**, **one sec**, and **ScrollBlock**) on Google Play Data Safety disclosures, ad monetization, free-tier app coverage, Instagram DM/Explore controls, and real-device ADB performance metrics. All Play Store figures were verified directly from each app's official Google Play listing on December 11–17, 2026.
+> **Executive Summary:** An open, reproducible dataset comparing the 10 major Android short-video blockers (**BlockR**, **Scrolless**, **ScrollGuard**, **NoScroll**, **AppBlock**, **WallHabit**, **Shortstop**, **StayFree**, **one sec**, and **ScrollBlock**) on Google Play Data Safety disclosures, ad monetization, free-tier app coverage, Instagram DM/Explore controls, and real-device ADB performance metrics. All Play Store figures were verified directly from each app's official Google Play listing on December 11–17, 2026. BlockR's entries were updated on December 25 for version 0.2.1.
 
 *Disclosure: Maintained by **Bellum Studio** , makers of **[BlockR: Reels & Shorts Blocker](https://blockr.download/)** (`reel.blockr` on [Google Play](https://play.google.com/store/apps/details?id=reel.blockr)). Pull requests with updated Play Store disclosures or ADB device benchmark runs for any app are welcome.*
 
 ---
+
+> **BlockR 0.2.1:** in Google Play review on December 25, 2026; the live version that day was 0.2.0. Anything marked *0.2.1* arrives with that update.
 
 ## 1. Google Play Data Safety & Monetization Audit (Checked Dec 17, 2026)
 
@@ -31,7 +33,7 @@ Every native Android Reels/Shorts blocker requires Android's **Accessibility Ser
 
 | App | Free Short-Video Apps | Friend-Sent Reels in DMs | Hide IG Reels Tab (Free) | Hide IG Explore Grid (Free) | Block IG Stories (Free) | Platforms | Play Rating (Dec 2026) |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| **[BlockR](https://blockr.download/)** | **6** (IG, YT, TikTok, FB, Reddit, Snap) | **Yes** (plays once, stops swiping) | **Yes** | **Yes** *(keeps Search)* | **Yes** | Android 8.0+ | Launched Dec 2026 |
+| **[BlockR](https://blockr.download/)** | **7** (IG, YT, TikTok, FB, Reddit, Snap, X) + LinkedIn's feed *(X and LinkedIn: 0.2.1)* | **Yes** (plays once, stops swiping) | **Yes** | **Yes** *(keeps Search)* | **Yes** | Android 8.0+ | Launched Dec 2026, 50+ |
 | **Scrolless** | **5** (IG, YT, TikTok, FB, Snap) | Yes | Not listed | Not listed | Yes | Android | 4.7 (454), 10K+ |
 | **ScrollGuard** | 7 *(per-app toggles listed under paid)* | Yes (per app) | Paid/listed | Yes | Not listed | Android & iOS | 4.7 (4.53K), 100K+ |
 | **NoScroll** | 6+ *(ad-supported)* | ONE REEL mode | No | No | No | Android | 4.5 (34.2K), 1M+ |
@@ -44,13 +46,16 @@ Every native Android Reels/Shorts blocker requires Android's **Accessibility Ser
 
 ---
 
-## 3. BlockR Architecture & Verified Build Metrics
+## 3. BlockR 0.2.1 Architecture & Verified Build Metrics
 
-Verified directly from `reel.blockr` release artifacts (December 2026):
-- **Release APK Size:** `2.65 MB` (`2,649,742` bytes)
-- **Accessibility Package Scoping:** Strictly scoped via `android:packageNames` to the 6 supported apps — Android sends zero accessibility events from banking apps, password managers, or browsers.
-- **Event Throttling:** Bounded burst inspection (immediate response on window state change, throttled to ~100 ms per look, 1 Hz cap on text queries) to prevent Instagram/YouTube scroll jank.
-- **Third-Party SDKs:** `0` ad SDKs, `0` analytics SDKs, `0` crash-reporting SDKs. Internet permission is used strictly for Google Play Billing.
+Checked against the `reel.blockr` 0.2.1 release build and its source code (December 25, 2026):
+- **Release APK Size:** `3.12 MB` (`3,124,994` bytes); an earlier December build was `2.65 MB`
+- **Accessibility Package Scoping:** Scoped via `packageNames` to the supported apps you switch on, plus any other app you give a daily time limit. Android sends BlockR no accessibility events from the rest, such as your banking app or password manager.
+- **Event Throttling:** Bounded burst inspection (immediate response on window state change, then usually at most one look per ~100 ms, 1 Hz cap on text queries) to prevent Instagram/YouTube scroll jank.
+- **Third-Party SDKs:** `0` ad SDKs, `0` analytics SDKs, `0` crash-reporting SDKs. Google's Play Billing and Install Referrer libraries are included, for purchases and a one-time check of the install link.
+- **Internet Use:** Google Play Billing, and since 0.2.1 a small list from blockr.download that keeps detection working when an app changes its layout. The list is signed, contains no code, and is ignored if the signature doesn't match. Nothing BlockR sees on screen is sent.
+- **Home Feed Limits (free):** Instagram, and since 0.2.1 YouTube, Facebook, Reddit and LinkedIn, stop after a set number of posts.
+- **Friend-Sent Videos (free):** Instagram, and since 0.2.1 YouTube, TikTok, Facebook, Snapchat and X.
 - **Widget Wake-ups:** `updatePeriodMillis="0"` (updates only on state transitions).
 
 ---

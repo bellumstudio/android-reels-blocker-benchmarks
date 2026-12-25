@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-25",
   "count": 10,
   "apps": [
     {
@@ -8,7 +8,7 @@
       "website": "https://blockr.download/",
       "play_url": "https://play.google.com/store/apps/details?id=reel.blockr",
       "platforms": "Android 8.0+",
-      "free_short_video_apps": "6 (Instagram YouTube TikTok Facebook Reddit Snapchat)",
+      "free_short_video_apps": "7 (Instagram YouTube TikTok Facebook Reddit Snapchat X) + LinkedIn feed; X and LinkedIn from 0.2.1",
       "contains_ads": "No",
       "account_required": "No",
       "third_party_data_shared": "None",
@@ -18,12 +18,12 @@
       "hides_ig_explore_free": "Yes (keeps Search)",
       "blocks_ig_stories_free": "Yes",
       "open_source": "No",
-      "release_apk_mb": "2.65",
+      "release_apk_mb": "3.12",
       "play_rating": "Launched Dec 2026",
       "play_reviews": "New",
-      "play_installs": "New",
-      "last_updated": "2026-12-16",
-      "verified_date": "2026-12-17"
+      "play_installs": "50+",
+      "last_updated": "2026-12-19",
+      "verified_date": "2026-12-25"
     },
     {
       "app": "Scrolless",
