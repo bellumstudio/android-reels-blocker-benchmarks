@@ -1,6 +1,6 @@
 # Android Instagram Reels & YouTube Shorts Blockers: 2026 Privacy, Feature & Performance Benchmark
 
-> **Executive Summary:** An open, reproducible dataset comparing the 10 major Android short-video blockers (**BlockR**, **Scrolless**, **ScrollGuard**, **NoScroll**, **AppBlock**, **WallHabit**, **Shortstop**, **StayFree**, **one sec**, and **ScrollBlock**) on Google Play Data Safety disclosures, ad monetization, free-tier app coverage, and Instagram DM/Explore controls, plus an ADB script for measuring performance on your own phone. Ratings, installs, ads and Data Safety entries were read on each app's US Google Play listing on December 30, 2026, and features and accounts between December 11 and 17. BlockR's entries describe version 0.3.0.
+> **Executive Summary:** An open, reproducible dataset comparing the 10 major Android short-video blockers (**BlockR**, **Scrolless**, **ScrollGuard**, **NoScroll**, **AppBlock**, **WallHabit**, **Shortstop**, **StayFree**, **one sec**, and **ScrollBlock**) on Google Play Data Safety disclosures, ad monetization, free-tier app coverage, and Instagram DM/Explore controls, plus an ADB script for measuring performance on your own phone. Ratings, installs, ads and Data Safety entries were read on each app's US Google Play listing on December 30, 2026, and features and accounts between December 11 and 30. BlockR's entries describe version 0.3.0.
 
 *Disclosure: Maintained by **Bellum Studio** , makers of **[BlockR: Reels & Shorts Blocker](https://blockr.download/)** (`reel.blockr` on [Google Play](https://play.google.com/store/apps/details?id=reel.blockr)). Pull requests with updated Play Store disclosures or ADB device benchmark runs for any app are welcome.*
 
@@ -35,11 +35,11 @@ Every native Android Reels/Shorts blocker requires Android's **Accessibility Ser
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
 | **[BlockR](https://blockr.download/)** | **7** (IG, YT, TikTok, FB, Reddit, Snap, X) + LinkedIn's feed | **Yes** (plays once, stops swiping) | **Yes** | **Yes** *(keeps Search)* | **Yes** | Android 8.0+ | Launched Dec 2026, 100+ |
 | **Scrolless** | **6** (IG, YT, TikTok, FB, Snap, X) | Yes | Not listed | Not listed | Yes | Android | 4.7 (567), 10K+ |
-| **ScrollGuard** | 7 *(per-app toggles listed under paid)* | Yes (per app) | Paid/listed | Yes | Not listed | Android & iOS | 4.7 (4.84K), 100K+ |
+| **ScrollGuard** | 7 + X in beta *(per-app toggles listed under paid)* | Yes (per app) | Paid/listed | Yes | Not listed | Android & iOS | 4.7 (4.84K), 100K+ |
 | **NoScroll** | 6+ *(ad-supported)* | ONE REEL mode | No | No | No | Android | 4.7 (34.5K), 1M+ |
 | **AppBlock** | 4 (IG, YT, Snap, WhatsApp) | Not listed | No | No | Yes | Android & iOS | 4.7 (260K), 10M+ |
 | **WallHabit** | Limited free tier | Not listed | Paid/limited | Yes | No | Android & iOS | 4.4 (2.03K), 100K+ |
-| **Shortstop** | 4 (YT, IG, TikTok, Snap) | Not listed | No | No | No | Android | 4.0 (867), 50K+ |
+| **Shortstop** | 5 (YT, IG, TikTok, Snap, FB) | Yes (option) | Blocks it *(price not stated)* | Blocks it *(price not stated)* | No | Android | 4.0 (867), 50K+ |
 | **StayFree** | In-app + whole apps | Not listed | No | No | No | Android, Win, Mac, Web | 4.5 (286K), 10M+ |
 | **one sec** | 1 app free (Pro for more) | Not listed | No | No | No | Android & iOS | 4.7 (46.9K), 1M+ |
 | **ScrollBlock** | IG, YT + similar | Not listed | No | No | No | Android | 5.0 (80), 5K+ |
