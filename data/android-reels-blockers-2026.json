@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "count": 10,
+  "note": "BlockR's entry describes version 0.3.0, sent to Google Play on 2026-12-30 and waiting for review; Google Play had 0.2.1 that day. Ratings, installs, update dates, ads and Data safety were read on the US Google Play listings on 2026-12-30, features and accounts between 2026-12-11 and 2026-12-17.",
   "apps": [
     {
       "app": "BlockR: Reels & Shorts Blocker",
@@ -8,7 +9,7 @@
       "website": "https://blockr.download/",
       "play_url": "https://play.google.com/store/apps/details?id=reel.blockr",
       "platforms": "Android 8.0+",
-      "free_short_video_apps": "7 (Instagram YouTube TikTok Facebook Reddit Snapchat X) + LinkedIn feed; X and LinkedIn from 0.2.1",
+      "free_short_video_apps": "7 (Instagram YouTube TikTok Facebook Reddit Snapchat X) + LinkedIn feed",
       "contains_ads": "No",
       "account_required": "No",
       "third_party_data_shared": "None",
@@ -18,12 +19,12 @@
       "hides_ig_explore_free": "Yes (keeps Search)",
       "blocks_ig_stories_free": "Yes",
       "open_source": "No",
-      "release_apk_mb": "3.12",
+      "release_apk_mb": "3.51",
       "play_rating": "Launched Dec 2026",
       "play_reviews": "New",
-      "play_installs": "50+",
-      "last_updated": "2026-12-19",
-      "verified_date": "2026-12-25"
+      "play_installs": "100+",
+      "last_updated": "2026-12-25",
+      "verified_date": "2026-12-30"
     },
     {
       "app": "Scrolless",
@@ -31,7 +32,7 @@
       "website": "https://github.com/DuarteBarbosaDev/Scrolless",
       "play_url": "https://play.google.com/store/apps/details?id=com.scrolless.app",
       "platforms": "Android",
-      "free_short_video_apps": "5 (Instagram YouTube TikTok Facebook Snapchat)",
+      "free_short_video_apps": "6 (Instagram YouTube TikTok Facebook Snapchat X)",
       "contains_ads": "No",
       "account_required": "No",
       "third_party_data_shared": "None declared",
@@ -43,10 +44,10 @@
       "open_source": "Yes",
       "release_apk_mb": "",
       "play_rating": "4.7",
-      "play_reviews": "454",
+      "play_reviews": "567",
       "play_installs": "10K+",
-      "last_updated": "2026-10-15",
-      "verified_date": "2026-12-11"
+      "last_updated": "2026-12-27",
+      "verified_date": "2026-12-30"
     },
     {
       "app": "ScrollGuard",
@@ -66,10 +67,10 @@
       "open_source": "No",
       "release_apk_mb": "",
       "play_rating": "4.7",
-      "play_reviews": "4.53K",
+      "play_reviews": "4.84K",
       "play_installs": "100K+",
-      "last_updated": "2026-12-09",
-      "verified_date": "2026-12-11"
+      "last_updated": "2026-12-28",
+      "verified_date": "2026-12-30"
     },
     {
       "app": "NoScroll",
@@ -88,11 +89,11 @@
       "blocks_ig_stories_free": "No",
       "open_source": "No",
       "release_apk_mb": "",
-      "play_rating": "4.5",
-      "play_reviews": "34.2K",
+      "play_rating": "4.7",
+      "play_reviews": "34.5K",
       "play_installs": "1M+",
       "last_updated": "2026-12-02",
-      "verified_date": "2026-12-17"
+      "verified_date": "2026-12-30"
     },
     {
       "app": "AppBlock",
@@ -112,10 +113,10 @@
       "open_source": "No",
       "release_apk_mb": "",
       "play_rating": "4.7",
-      "play_reviews": "257K",
+      "play_reviews": "260K",
       "play_installs": "10M+",
-      "last_updated": "2026-12-14",
-      "verified_date": "2026-12-17"
+      "last_updated": "2026-12-26",
+      "verified_date": "2026-12-30"
     },
     {
       "app": "WallHabit",
@@ -134,11 +135,11 @@
       "blocks_ig_stories_free": "No",
       "open_source": "No",
       "release_apk_mb": "",
-      "play_rating": "4.6",
-      "play_reviews": "2K",
+      "play_rating": "4.4",
+      "play_reviews": "2.03K",
       "play_installs": "100K+",
       "last_updated": "2026-10-24",
-      "verified_date": "2026-12-17"
+      "verified_date": "2026-12-30"
     },
     {
       "app": "Shortstop",
@@ -151,17 +152,17 @@
       "account_required": "No",
       "third_party_data_shared": "Financial info & Device or other IDs",
       "data_collected_play_safety": "Personal info Financial info + 3 others",
-      "friend_dm_reels_allowed": "No (blocks feed)",
+      "friend_dm_reels_allowed": "Not listed",
       "hides_ig_reels_tab_free": "No",
       "hides_ig_explore_free": "No",
       "blocks_ig_stories_free": "No",
       "open_source": "No",
       "release_apk_mb": "",
-      "play_rating": "Unlisted",
-      "play_reviews": "Unlisted",
+      "play_rating": "4.0",
+      "play_reviews": "867",
       "play_installs": "50K+",
-      "last_updated": "2026-12-13",
-      "verified_date": "2026-12-17"
+      "last_updated": "2026-12-28",
+      "verified_date": "2026-12-30"
     },
     {
       "app": "StayFree",
@@ -181,10 +182,10 @@
       "open_source": "No",
       "release_apk_mb": "",
       "play_rating": "4.5",
-      "play_reviews": "285K",
+      "play_reviews": "286K",
       "play_installs": "10M+",
-      "last_updated": "2026-12-13",
-      "verified_date": "2026-12-17"
+      "last_updated": "2026-12-26",
+      "verified_date": "2026-12-30"
     },
     {
       "app": "one sec",
@@ -195,8 +196,8 @@
       "free_short_video_apps": "1 app free (Pro for more)",
       "contains_ads": "No",
       "account_required": "Optional",
-      "third_party_data_shared": "See Play listing",
-      "data_collected_play_safety": "See Play listing",
+      "third_party_data_shared": "None declared",
+      "data_collected_play_safety": "No data collected",
       "friend_dm_reels_allowed": "Not listed",
       "hides_ig_reels_tab_free": "No",
       "hides_ig_explore_free": "No",
@@ -204,10 +205,10 @@
       "open_source": "No",
       "release_apk_mb": "",
       "play_rating": "4.7",
-      "play_reviews": "46.7K",
+      "play_reviews": "46.9K",
       "play_installs": "1M+",
-      "last_updated": "2026-11-20",
-      "verified_date": "2026-12-11"
+      "last_updated": "2026-12-15",
+      "verified_date": "2026-12-30"
     },
     {
       "app": "ScrollBlock",
@@ -218,8 +219,8 @@
       "free_short_video_apps": "Instagram YouTube + similar",
       "contains_ads": "No",
       "account_required": "No",
-      "third_party_data_shared": "See Play listing",
-      "data_collected_play_safety": "See Play listing",
+      "third_party_data_shared": "None declared",
+      "data_collected_play_safety": "No data collected",
       "friend_dm_reels_allowed": "Not listed",
       "hides_ig_reels_tab_free": "No",
       "hides_ig_explore_free": "No",
@@ -227,10 +228,10 @@
       "open_source": "No",
       "release_apk_mb": "",
       "play_rating": "5.0",
-      "play_reviews": "74",
+      "play_reviews": "80",
       "play_installs": "5K+",
-      "last_updated": "2026-11-15",
-      "verified_date": "2026-12-11"
+      "last_updated": "2026-12-11",
+      "verified_date": "2026-12-30"
     }
   ]
 }

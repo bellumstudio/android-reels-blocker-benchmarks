@@ -7,7 +7,7 @@ Measures real-device metrics with zero root required:
 4. Per-UID battery estimate (`dumpsys batterystats`) over a timed scripted session
 
 Usage:
-    python scripts/run_phone_benchmark.py --package reel.blockr --duration 120 --label "BlockR 0.1.4"
+    python scripts/run_phone_benchmark.py --package reel.blockr --duration 120 --label "BlockR 0.3.0"
     python scripts/run_phone_benchmark.py --baseline --duration 120 --label "No blocker (baseline)"
 
 Results are appended to data/phone-performance-results.csv.
