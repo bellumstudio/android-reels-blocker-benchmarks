@@ -6,7 +6,7 @@
 
 ---
 
-> **BlockR 0.3.0:** sent to Google Play on December 30, 2026 and waiting for Google's review; Play had 0.2.1 that day. Anything marked *0.3.0* arrives with that update.
+> **BlockR:** entries describe version 0.3.0. Anything marked *0.3.0* is new in that version.
 
 ## 1. Google Play Data Safety & Monetization Audit (Read Dec 30, 2026; Accounts Dec 11 to 17)
 
